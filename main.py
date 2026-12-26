@@ -1,5 +1,7 @@
 import os
 
+# Two translate passes split letters from counts; listcomp repeats + one join.
+
 in_dir = os.environ.get("MAKEFUN_INPUT_DIR") or "/input"
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 fname = os.listdir(in_dir)[0]
